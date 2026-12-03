@@ -3,7 +3,7 @@
   Edit this file to update links, numbers, gallery images and YouTube videos.
 */
 window.KAMALZONE = {
-  brand: "Kamalzone",
+  brand: "Kamal_thelotus_zone",
   creator: "Kamalpreet Matharu",
   instagram: "https://www.instagram.com/kamalpreet.matharu?fqnt=d3p0MmUwZzY0NWM4",
   youtube: "https://youtube.com/@kpreetmatharu?si=ZVhqNP0ovjlOodF2",
